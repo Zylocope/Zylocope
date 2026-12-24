@@ -1,79 +1,43 @@
-# La Min Oo (Foster Zyne)
+# La Min Oo
 
-**Welcome to my GitHub — pick a quest.**  
-I’m a CS student in Thailand building **Data/ML systems** + **game analytics** (and I like turning ideas into shippable projects).
+AI engineer in Bangkok, Thailand. I build AI agents, machine learning models and the apps around them.
 
-**Start here (10 seconds):**
-- Want my best work? → **[Featured Quests](#-featured-quests)**
-- Want tools/stack? → **[Loadout](#-loadout-tech-stack)**
-- Want to collab? → **[Party Up](#-party-up-contact--collab)**
+I'm an AI intern at NNPC Consulting, where I'm building three AI agents for customer service, sales and finance with n8n, Qdrant, PostgreSQL and Ollama. I graduated in Computer Science (Cum Laude) from Assumption University in November 2026.
 
----
+**Looking for:** a full-time AI, data or software job from February 2027. Open to relocating, especially to Singapore.
 
-## Current Quest
-- Training deeper ML/NLP skills (feature engineering, tuning, text pipelines)
-- Exploring ML for games (match prediction, draft analysis, recommender ideas)
-- Leveling up engineering fundamentals (structure, testing, docs)
+[Portfolio](https://zylocope.github.io) · [LinkedIn](https://www.linkedin.com/in/la-min-oo-a318a039b/) · [Email](mailto:laminoo2001@gmail.com)
 
 ---
 
-## Featured Quests
-> Three projects that best represent what I build.
+## Projects
 
-### 1) Nexus Sight — LoL Draft Win Predictor  
-**Predictive draft analysis engine** that estimates win probability from draft + team strength.
+### [Appleland Admin](https://github.com/Zylocope/babyland_admin_dashboard)
+The admin system for a baby store and indoor playground in Myanmar, used daily by the shop's staff. It has an AI assistant that answers questions from live shop data through 17 read-only tools.
+`React` `Gemini function calling` `Tailwind CSS`
 
-- **Proof:** ~**71% validation accuracy** (XGBoost)  
-- **Build:** FastAPI + React + TypeScript + SQLite  
-- **Repo:** https://github.com/Zylocope/LOL-game-analyzer
+### [Nexus Sight](https://github.com/Zylocope/LOL-game-analyzer)
+Estimates each team's chance to win a pro League of Legends game. Tested once on 1,970 games from 2026, it gave better probabilities than a tuned Elo rating (log loss 0.634 vs 0.644). [Live demo](https://lol-game-analyzer.onrender.com)
+`Python` `scikit-learn` `FastAPI` `React` `TypeScript`
 
-### 2) EazyMove — Delivery Management System (DB + Web)  
-A **Next.js delivery management** app built to showcase a real relational workflow: customers → orders → drivers → delivery state.
+### [SEEiT-CV](https://github.com/Kinosaur/SEEiT-CV)
+An Android app that recognises road objects for visually impaired people and works offline. Built in a team of three.
+`TensorFlow Lite` `ML Kit` `React Native`
 
-- **Proof:** full CRUD workflows + driver assignment + cost calculation (no GPS; formula-based)  
-- **Build:** Next.js 14 (App Router) + TypeScript + Tailwind + shadcn/ui  
-- **Repo:** https://github.com/Zylocope/EazyMoveApp
+### [AI Pulse](https://github.com/Zylocope/ai-trend-tracker)
+Compares how much attention 34 AI tools get with how well they score on benchmarks. It updates itself every day.
+`Python` `GitHub Actions`
 
-### 3) SEEiT-CV — Accessibility Computer Vision App  
-A React Native app using computer vision + audio feedback to help visually impaired users navigate environments.
+### [Zyne](https://github.com/Zylocope/zyne-ai)
+A personal reading and focus app for Windows and Android from one codebase.
+`Tauri` `JavaScript` `SQLite`
 
-- **Proof:** real-time object detection + TTS + accessibility-first features  
-- **Build:** React Native (Expo) + ML Kit + TensorFlow Lite  
-- **Repo:** https://github.com/Kinosaur/SEEiT-CV
-
----
-
-## Loadout (Tech Stack)
-<a href="#">
-  <img align="right" width="250" src="https://github.com/user-attachments/assets/4c702f36-38ac-4808-b60b-d15bd2f6b5dc" alt="Tech Stack Animation" />
-</a>
-
-**Data Science & Machine Learning**  
-<br>
-<img src="https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-
-**Core Languages**  
-<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-
-**Web & App Development**  
-<br>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" /> <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-
-**Game Development & Version Control**  
-<br>
-<img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
----
-
-## Side Quests (Other Notable Work)
-Short missions I’ve completed along the way:
-
--  **NLP Contribution Analyst** — Streamlit app that scores meeting participation from transcripts using Sentence‑BERT + zero‑shot classification.
--  **Titanic Survival Pipeline** — EDA → feature engineering → tree-based models (end‑to‑end notebook).
--  **SpaceWar (Contributor)** — Java/Swing 2D arcade shooter with custom game logic + sprite animations.
+**Smaller projects:** [NLP Contribution Analyst](https://github.com/Zylocope/NLP_contribution_analyst) (scores meeting participation from transcripts) · [EazyMove](https://github.com/Zylocope/EazyMoveApp) (delivery management web app) · [Titanic survival](https://github.com/Zylocope/Data_mining_titanic) (data mining notebook)
 
 ---
 
-## Party Up (Contact / Collab)
-- I’m open to collaborating on **Data/ML**, **NLP**, or **game analytics** projects.
-- **Contact:** open a GitHub Issue on any repo, or message me on Facebook (**FosterZyne**).
+## Skills
+
+- **AI and LLMs:** function calling, retrieval (Qdrant), n8n agent workflows, Ollama
+- **Machine learning:** Python, Pandas, scikit-learn, TensorFlow Lite, computer vision
+- **Software:** JavaScript, TypeScript, React, FastAPI, SQL, Docker, Git
