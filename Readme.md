@@ -8,6 +8,8 @@ I'm an AI intern at NNPC Consulting, where I'm building three AI agents for cust
 
 [Portfolio](https://zylocope.github.io) · [LinkedIn](https://www.linkedin.com/in/la-min-oo-a318a039b/) · [Email](mailto:laminoo2001@gmail.com)
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
 ---
 
 ## Projects
@@ -19,6 +21,8 @@ The admin system for a baby store and indoor playground in Myanmar, used daily b
 ### [Nexus Sight](https://github.com/Zylocope/LOL-game-analyzer)
 Estimates each team's chance to win a pro League of Legends game. Tested once on 1,970 games from 2026, it gave better probabilities than a tuned Elo rating (log loss 0.634 vs 0.644). [Live demo](https://lol-game-analyzer.onrender.com)
 `Python` `scikit-learn` `FastAPI` `React` `TypeScript`
+
+<a href="https://lol-game-analyzer.onrender.com"><img src="images/nexus-sight.png" alt="Nexus Sight start page" width="640"></a>
 
 ### [SEEiT-CV](https://github.com/Kinosaur/SEEiT-CV)
 An Android app that recognises road objects for visually impaired people and works offline. Built in a team of three.
